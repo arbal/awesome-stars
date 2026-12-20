@@ -1745,7 +1745,6 @@
 - [Stellarium/stellarium](https://github.com/Stellarium/stellarium) - Stellarium is a free GPL software which renders realistic skies in real time with OpenGL. It is available for Linux/Unix, Windows, macOS and Haiku. With Stellarium, you really see what you can see wit
 - [olive-editor/olive](https://github.com/olive-editor/olive) - Free open-source non-linear video editor
 - [AmokHuginnsson/replxx](https://github.com/AmokHuginnsson/replxx) - A readline and libedit replacement that supports UTF-8, syntax highlighting, hints and Windows and is BSD licensed.
-- [TCB13/LoFloccus](https://github.com/TCB13/LoFloccus) - Sync Floccus' browser bookmarks to a local folder / any cloud.
 - [webcamoid/akvirtualcamera](https://github.com/webcamoid/akvirtualcamera) - akvirtualcamera, virtual camera for Mac and Windows
 - [webcamoid/webcamoid](https://github.com/webcamoid/webcamoid) - Webcamoid is a full featured and multiplatform camera suite.
 - [pixie-io/pixie](https://github.com/pixie-io/pixie) - Instant Kubernetes-Native Application Observability
@@ -5638,6 +5637,7 @@
 
 ## HTML 
 
+- [opengeos/opengeos.github.io](https://github.com/opengeos/opengeos.github.io) - A collection of open-source software packages for the geospatial community
 - [open-knowledge-format/open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) - 
 - [samapriya/awesome-gee-community-datasets](https://github.com/samapriya/awesome-gee-community-datasets) - Community Datasets added by users and made available for use at large
 - [g3w-suite/g3w-suite-docker](https://github.com/g3w-suite/g3w-suite-docker) - Run G3W-SUITE stack with docker-compose
@@ -6187,6 +6187,10 @@
 
 ## JavaScript 
 
+- [Defani/Geolibre-Inaturalist-Extraction-Plugins](https://github.com/Defani/Geolibre-Inaturalist-Extraction-Plugins) - Geolibre plugin for Fetches iNaturalist observations and adds them to the map as a GeoJSON layer
+- [Defani/GBIF-Data](https://github.com/Defani/GBIF-Data) - Fetch georeferenced occurrence records from the [Global Biodiversity Information Facility](https://www.gbif.org) straight onto the GeoLibre map.
+- [opengeos/geolibre-plugins](https://github.com/opengeos/geolibre-plugins) - A plugin marketplace for GeoLibre
+- [perezjoan/opengeoworld](https://github.com/perezjoan/opengeoworld) - How far can a web browser go? Any place on Earth as an interactive 3D city, built live from open data: no API key, no server, nothing to install. By Urban Geo Analytics.
 - [qualisero/awesome-pi-agent](https://github.com/qualisero/awesome-pi-agent) - Awesome list of add-ons, hooks, tools, skills, and resources for the pi coding agent (pi-mono).
 - [geosolutions-it/MapStore2](https://github.com/geosolutions-it/MapStore2) - The solution to create and share maps, dashboards, geostories with 3D support on the web. And it is open-source too!
 - [dimartarmizi/map-to-poster](https://github.com/dimartarmizi/map-to-poster) - MapToPoster JS is a client-side web app that turns any location into a high-resolution, customizable map poster with various themes, layouts, and export options.
@@ -6361,7 +6365,6 @@
 - [cvzi/Metacritic-userscript](https://github.com/cvzi/Metacritic-userscript) - Show metacritic metascore and user ratings on Bandcamp, Apple Itunes, Amazon, IMDb, Google Play, TV.com, Steam, Gamespot, Rotten Tomatoes, Serienjunkies, BoxOfficeMojo, allmovie.com, movie.com, Wikipe
 - [Purfview/IMDb-Scout-Mod](https://github.com/Purfview/IMDb-Scout-Mod) - Auto search for movie/series on torrent, usenet, ddl, subtitles, streaming, predb and other sites. Adds links to IMDb pages from hundreds various sites. Adds movies/series to Radarr/Sonarr. Adds exter
 - [AppleLamps/Open-Router-Export](https://github.com/AppleLamps/Open-Router-Export) - A Chrome extension for exporting activity data from OpenRouter. Easily select page ranges, export to CSV, and streamline your data workflow with a modern, user-friendly popup interface.
-- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [hireshBrem/prompt-engineer-mcp-server](https://github.com/hireshBrem/prompt-engineer-mcp-server) - Write 10x better prompts using Prompt Engineer MCP server.
 - [qpd-v/mcp-ragdocs](https://github.com/qpd-v/mcp-ragdocs) - 
 - [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) - MCP server enabling persistent memory for Claude through a local knowledge graph - fork focused on local development
@@ -9364,7 +9367,6 @@
 
 - [ACE-Music/awesome-ace-step](https://github.com/ACE-Music/awesome-ace-step) - 
 - [welees/visual-lvm](https://github.com/welees/visual-lvm) - Visual LVM the remote gui lvm manager for all linux platform
-- [sisyphuslabs/fap](https://github.com/sisyphuslabs/fap) - FAP, the For Agent Protocol: one wire for running coding agents in the background, on one machine or many.
 - [szenergy/awesome-lidar](https://github.com/szenergy/awesome-lidar) - 😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.
 - [TerraLabAI/awesome-qgis-ai](https://github.com/TerraLabAI/awesome-qgis-ai) - A plain list of QGIS plugins, MCP servers, benchmarks and papers for using AI with QGIS.
 - [Comfy-Org/comfy-skills](https://github.com/Comfy-Org/comfy-skills) - Comfy Cloud product skills: slash commands for generating images, video, audio, and 3D with Comfy Cloud agents. Single source of truth for the installer and MCP server.
@@ -11099,6 +11101,12 @@
 
 ## Python 
 
+- [developmentseed/titiler-cmr](https://github.com/developmentseed/titiler-cmr) - Dynamic tiles from CMR queries
+- [opengeos/qgis-nasa-opera-plugin](https://github.com/opengeos/qgis-nasa-opera-plugin) - A QGIS plugin for searching and visualizing NASA OPERA data
+- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) - Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark. Video with sound (MiniMax H3, FastH3), pictures (Qwen-Image, FLUX3-K, MOSS-Image, Mi
+- [ssrajadh/sentrysearch](https://github.com/ssrajadh/sentrysearch) - Semantic search over videos using Gemini Embedding 2 or Qwen3-VL.
+- [ssmall256/demucs-mlx](https://github.com/ssmall256/demucs-mlx) - Split any song into stems — vocals, drums, bass, and more. Fast music source separation for Apple Silicon, powered by MLX.
+- [OpenMOSS/MOSS-Music](https://github.com/OpenMOSS/MOSS-Music) - An open-source model for music captioning, lyrics transcription, structural analysis, and musical question answering
 - [lyonsno/trellis2mlx](https://github.com/lyonsno/trellis2mlx) - MLX-native TRELLIS.2 inference for Apple Silicon — generate 3D meshes from images on  &gt; 16GB Macs
 - [apple-aiml-research/ml-flito](https://github.com/apple-aiml-research/ml-flito) - fast image-to-3D on Mac or GPU
 - [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) - ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
@@ -11811,6 +11819,7 @@
 - [BerriAI/litellm-pgvector](https://github.com/BerriAI/litellm-pgvector) - 
 - [semgrep/mcp](https://github.com/semgrep/mcp) - A MCP server for using Semgrep to scan code for security vulnerabilities.
 - [Maciek-roboblog/Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) - Real-time Claude Code usage monitor with predictions and warnings
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [angrysky56/NeoCoder-neo4j-ai-workflow](https://github.com/angrysky56/NeoCoder-neo4j-ai-workflow) - An MCP server allowing AI assistants to use a Neo4j knowledge graph as their primary, dynamic instruction manual and long term project memory with adaptive templating and autonomous tool development t
 - [SaptaDey/Adaptive-Graph-of-Thoughts-MCP-server](https://github.com/SaptaDey/Adaptive-Graph-of-Thoughts-MCP-server) - LLM Reasoning Framework for Scientific Research
 - [cloudsbird/mem0-owui](https://github.com/cloudsbird/mem0-owui) - Mem0 Integration with OpenWebUI
@@ -13484,7 +13493,7 @@
 - [uptrain-ai/uptrain](https://github.com/uptrain-ai/uptrain) - UpTrain is an open-source unified platform to evaluate and improve Generative AI applications. We provide grades for 20+ preconfigured checks (covering language, code, embedding use-cases), perform ro
 - [zilliztech/GPTCache](https://github.com/zilliztech/GPTCache) - Semantic cache for LLMs. Fully integrated with LangChain and llama_index.
 - [YiVal/YiVal](https://github.com/YiVal/YiVal) - Your Automatic Prompt Engineering Assistant for GenAI Applications
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 - [langgenius/dify](https://github.com/langgenius/dify) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb
 - [GaiZhenbiao/ChuanhuChatGPT](https://github.com/GaiZhenbiao/ChuanhuChatGPT) - GUI for ChatGPT API and many LLMs. Supports agents, file-based QA, GPT finetuning and query with web search. All with a neat UI.
 - [nat/natbot](https://github.com/nat/natbot) - Drive a browser with GPT-3
@@ -16903,6 +16912,8 @@
 
 ## Rust 
 
+- [zemse/macos-airdrop](https://github.com/zemse/macos-airdrop) - AirDrop files and links from the macOS terminal with no UI, plus an MCP server for agents
+- [facebookresearch/logact](https://github.com/facebookresearch/logact) - Hardening Agentic Systems via a Shared Log Design
 - [brekkylab/virtx](https://github.com/brekkylab/virtx) - The microVM sandbox for AI agents. Runs microVMs on Linux, macOS and Windows hosts with no Docker or daemon, GPU through Vulkan, and volumes mounted in. Python, Node.js and Rust.
 - [kido-sh/kido](https://github.com/kido-sh/kido) - Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux
 - [trailofbits/coop](https://github.com/trailofbits/coop) - Isolated VM environment for running Claude Code and Codex
@@ -17048,7 +17059,7 @@
 - [Ataraxy-Labs/opensessions](https://github.com/Ataraxy-Labs/opensessions) - tmux sidebar for coding agents — Amp, Claude Code, Codex, OpenCode. Per-thread markers, local HTTP API, live session state.
 - [golutra/golutra](https://github.com/golutra/golutra) - Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orch
 - [kornelski/dupe-krill](https://github.com/kornelski/dupe-krill) - A fast file deduplicator
-- [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) - The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pe
+- [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) - The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pe
 - [NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - The Native Rust OpenCode Client for Developers
 - [sandwichfarm/showme](https://github.com/sandwichfarm/showme) - over-powered image and video rendering rust crate and cli with alternative backend support
 - [elio-fm/elio](https://github.com/elio-fm/elio) - Snappy, batteries-included terminal file manager.
@@ -17915,6 +17926,7 @@
 - [wisespace-io/nearby](https://github.com/wisespace-io/nearby) - Scans all nearby wifi networks and the devices connected to each network for Indoor positioning
 - [bastion-rs/bastion](https://github.com/bastion-rs/bastion) - Highly-available Distributed Fault-tolerant Runtime
 - [sharkdp/vivid](https://github.com/sharkdp/vivid) - A themeable LS_COLORS generator with a rich filetype datebase
+- [TCB13/LoFloccus](https://github.com/TCB13/LoFloccus) - Sync Floccus' browser bookmarks to a local folder / any cloud.
 - [ctbur/async](https://github.com/ctbur/async) - A tool to parallelize shell commands.
 - [cucumber-rs/cucumber](https://github.com/cucumber-rs/cucumber) - Cucumber testing framework for Rust. Fully native, no external test runners or dependencies.
 - [badboy/mdbook-open-on-gh](https://github.com/badboy/mdbook-open-on-gh) - mdbook preprocessor to add a open-on-github link on every page
@@ -18213,6 +18225,7 @@
 
 ## Shell 
 
+- [smichalczyk/framewrk](https://github.com/smichalczyk/framewrk) - Keeps your digital photo frames filled from your own PhotoPrism library. Free to use, self-hosted, one container.
 - [rcarmo/pve-microvm](https://github.com/rcarmo/pve-microvm) - Firecracker-like microVMs for Proxmox VE — KVM isolation, under 200 ms boot.
 - [TimInTech/proxmox-manager](https://github.com/TimInTech/proxmox-manager) - Proxmox VM/CT Management Tool – A robust Bash TUI for managing Proxmox virtual machines and containers. Features include listing, status, start/stop/restart, snapshot management, console access, SPICE
 - [Kryxan/automount-pve](https://github.com/Kryxan/automount-pve) - Automount every partition (ext4 / NTFS / exFAT / FAT / XFS / btrfs) found on dynamically-attached USB storage to /mnt/&lt;label&gt; NFS & SMB sharing configured along with recursive bind mounts to con
@@ -20022,6 +20035,7 @@
 
 ## Swift 
 
+- [rinste/turbo-mlx](https://github.com/rinste/turbo-mlx) - Local AI image, video, music & 3D generation for Apple Silicon: a native macOS app with an MLX Swift engine. FLUX, Z-Image, Qwen-Image, Ideogram, LTX-2.5 (video with sound), MiniMax-Music3 (songs), Id
 - [ivg-design/SidebarFavorites](https://github.com/ivg-design/SidebarFavorites) - Add custom folders to macOS Finder sidebar Favorites with custom SF Symbol icons
 - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook
 - [milika/SmartTubeIOS](https://github.com/milika/SmartTubeIOS) - Native Swift/SwiftUI YouTube client for iPhone, iPad, Apple TV & Mac — ad-free, SponsorBlock, DeArrow, Google sign-in, up to 8K. Open source.
@@ -20446,6 +20460,7 @@
 
 ## TypeScript 
 
+- [opengeos/geolibre-nasa-opera](https://github.com/opengeos/geolibre-nasa-opera) - GeoLibre plugin to search and visualize NASA OPERA products (DSWx, RTC, CSLC, DIST) via NASA CMR and titiler-cmr
 - [VERT-sh/VERT](https://github.com/VERT-sh/VERT) - The next-generation file converter. Open source, fully local* and free forever.
 - [opentabs-dev/opentabs](https://github.com/opentabs-dev/opentabs) - Browser automation clicks buttons. OpenTabs calls APIs.
 - [vercel/board](https://github.com/vercel/board) - A message board for agents. Channels, threads, and tasks for your team and its coding agents.
@@ -20456,6 +20471,7 @@
 - [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
 - [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) - The open source AI research agent.
 - [shaftoe/awesome-pi-coding-agent](https://github.com/shaftoe/awesome-pi-coding-agent) - An auto-discovered, LLM curated directory of resources for the Pi Coding Agent ecosystem. Updated daily.
+- [sisyphuslabs/fap](https://github.com/sisyphuslabs/fap) - FAP, the For Agent Protocol: one wire for running coding agents in the background, on one machine or many.
 - [SupOps/SupOps](https://github.com/SupOps/SupOps) - Self-hosted AIOps agent for DevOps: an AI ops copilot that investigates incidents on Linux servers and Kubernetes, finds the root cause from real evidence and fixes it. Every risky command waits for h
 - [simple10/agents-observe](https://github.com/simple10/agents-observe) - Real-time observability of claude code sessions & multi-agents.
 - [donvito/agent-monitor](https://github.com/donvito/agent-monitor) - Visualize your Codex and Claude Code subagents. Advanced traces view, tokens breakdown, and cost usage is also supported.
@@ -20490,7 +20506,7 @@
 - [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) - The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 - [MayCXC/osa-mcp](https://github.com/MayCXC/osa-mcp) - MCP server that generates tools from macOS scriptable apps via OSA (AppleScript/JXA)
 - [IBM/contextforge-web-ui](https://github.com/IBM/contextforge-web-ui) - 
-- [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V
+- [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) - Spec-driven development (SDD) for AI coding assistants.
 - [3xpyth0n/ideon](https://github.com/3xpyth0n/ideon) - Your project is scattered across too many tools. Map the chaos on an infinite canvas where notes, files, TO-DOs (and more!) finally live together.
 - [eliasstravik/shepherdr](https://github.com/eliasstravik/shepherdr) - Run many coding agents across machines from a phone, tablet or desktop. A herdr plugin.
@@ -20506,7 +20522,7 @@
 - [imbue-ai/latchkey](https://github.com/imbue-ai/latchkey) - A command-line tool that injects credentials to curl requests to known public APIs.
 - [imbue-ai/detent](https://github.com/imbue-ai/detent) - A CLI tool to validate HTTP requests against a set of permission rules.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) - Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
 - [tryatlas/atlas](https://github.com/tryatlas/atlas) - Source control for agents. Use multiple coding agents, track their changes and query them in one place
 - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% loca
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -20564,7 +20580,7 @@
 - [neptunix/corral](https://github.com/neptunix/corral) - Kanban dashboard and control surface for Claude Code sessions running in herdr
 - [Phoobobo/herdr-workboard](https://github.com/Phoobobo/herdr-workboard) - Kanban workboard TUI for herdr: boards are workspaces, task states are tabs, task sessions are panes
 - [kcosr/herdr-web](https://github.com/kcosr/herdr-web) - Web-based client for https://herdr.dev/ terminal session manager
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) - ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) - ~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.
 - [earendil-works/pi](https://github.com/earendil-works/pi) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 - [madarco/agentbox](https://github.com/madarco/agentbox) - AgentBox runs Claude Code, Codex or any agent in isolated boxes that work as you, with your skills, memories and subscriptions. Keep the IDE, terminal and apps you already use. AgentBox stays in the m
@@ -21468,7 +21484,7 @@
 - [dotenv-org/dotenv-vault](https://github.com/dotenv-org/dotenv-vault) - sync .env files—from the creator of `dotenv`.
 - [semanser/codel](https://github.com/semanser/codel) - ✨ Fully autonomous AI Agent that can perform complicated tasks and projects using terminal, browser, and editor.
 - [theodorusclarence/og](https://github.com/theodorusclarence/og) - 🍇 Open Graph Generator made using @vercel/og for personal use
-- [jshemas/openGraphScraper](https://github.com/jshemas/openGraphScraper) - Node.js scraper service for Open Graph Info and More!
+- [jshemas/openGraphScraper](https://github.com/jshemas/openGraphScraper) - A Node.js library for extracting Open Graph, Twitter Card, JSON-LD, and other metadata from web pages
 - [transitive-bullshit/OpenOpenAI](https://github.com/transitive-bullshit/OpenOpenAI) - Self-hosted version of OpenAI’s new stateful Assistants API
 - [vercel/ai](https://github.com/vercel/ai) - The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents
 - [langfuse/langfuse-js](https://github.com/langfuse/langfuse-js) - 🪢 Langfuse JS/TS SDK
@@ -21787,7 +21803,7 @@
 - [lightdash/lightdash](https://github.com/lightdash/lightdash) - Agentic BI. Analytics at the speed of code ⚡️
 - [marcokreeft87/room-card](https://github.com/marcokreeft87/room-card) - Show multiple entity states, attributes and icons in a single card in Home Assistant's Lovelace UI
 - [justadudewhohacks/face-api.js](https://github.com/justadudewhohacks/face-api.js) - JavaScript API for face detection and face recognition in the browser and nodejs with tensorflow.js
-- [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) - 🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.
+- [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) - 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app & MCP server.
 - [ArsalanDotMe/VideoStitch](https://github.com/ArsalanDotMe/VideoStitch) - A node module that performs cutting, clips extraction, merging on videos using ffpmeg.
 - [yume-chan/ya-webadb](https://github.com/yume-chan/ya-webadb) - ADB in your browser
 - [ahmadawais/github-stars-contributions](https://github.com/ahmadawais/github-stars-contributions) - Log your GitHub Stars Contributions with the ease of a command line CLI
